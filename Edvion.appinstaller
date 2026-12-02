@@ -5,8 +5,8 @@
     Uri="https://rizkyraph-hub.github.io/edvion_2.0-release/Edvion.appinstaller">
 
   <MainPackage
-      Name="Edvion.Edvion2"
-      Version="2.0.0.0"
+      Name="com.user.edvion-secure-assesment"
+      Version="0.1.0.0"
       Publisher="CN=Edvion Local Test"
       Uri="https://rizkyraph-hub.github.io/edvion_2.0-release/Edvion-2.0.msix"
       ProcessorArchitecture="x64" />
